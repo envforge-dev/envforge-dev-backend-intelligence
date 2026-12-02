@@ -1,0 +1,5 @@
+# Backend Intelligence
+
+- https://raw.githubusercontent.com/envforge-dev/envforge-dev-backend-intelligence/main/SKILL.md
+- https://raw.githubusercontent.com/envforge-dev/envforge-dev-backend-intelligence/main/AI.md
+- https://raw.githubusercontent.com/envforge-dev/envforge-dev-backend-intelligence/main/ROUTING.md

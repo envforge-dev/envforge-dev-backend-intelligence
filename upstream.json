@@ -1,0 +1,154 @@
+[
+  {
+    "repo": "wshobson/agents",
+    "branch": "main",
+    "license": "MIT",
+    "lastPush": "2026-11-30",
+    "mode": "Imported",
+    "role": "API design and architecture"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "branch": "main",
+    "license": "MIT",
+    "lastPush": "2026-12-01",
+    "mode": "Imported",
+    "role": "Backend patterns, data, security, container and release"
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "branch": "main",
+    "license": "MIT",
+    "lastPush": "2026-12-02",
+    "mode": "Imported",
+    "role": "Schema and secrets"
+  },
+  {
+    "repo": "kerwinarlan/backend-engineering-intelligence",
+    "branch": "main",
+    "license": "MIT",
+    "lastPush": "2026-09-06",
+    "mode": "Imported",
+    "role": "Director, reliability and readiness"
+  },
+  {
+    "repo": "vstorm-co/production-stack-skills",
+    "branch": "main",
+    "license": "MIT",
+    "lastPush": "2026-04-16",
+    "mode": "Imported",
+    "role": "FastAPI, Docker, security, deployment, monitoring"
+  },
+  {
+    "repo": "mayanklau/backend-skill",
+    "branch": "main",
+    "license": "No license identified",
+    "lastPush": "2026-03-15",
+    "mode": "Reference only",
+    "role": "Backend patterns"
+  },
+  {
+    "repo": "borghei/Claude-Skills",
+    "branch": "main",
+    "license": "MIT + Commons Clause",
+    "lastPush": "2026-11-24",
+    "mode": "Reference only",
+    "role": "Senior backend; commercial restriction"
+  },
+  {
+    "repo": "laravel/boost",
+    "branch": "main",
+    "license": "MIT",
+    "lastPush": "2026-12-01",
+    "mode": "README imported",
+    "role": "Laravel integration"
+  },
+  {
+    "repo": "supabase/agent-skills",
+    "branch": "main",
+    "license": "MIT",
+    "lastPush": "2026-11-12",
+    "mode": "Imported",
+    "role": "Postgres guidance"
+  },
+  {
+    "repo": "cloudflare/skills",
+    "branch": "main",
+    "license": "Apache-2.0",
+    "lastPush": "2026-11-25",
+    "mode": "Imported",
+    "role": "Workers best practices"
+  },
+  {
+    "repo": "trailofbits/skills",
+    "branch": "main",
+    "license": "CC-BY-SA-4.0",
+    "lastPush": "2026-12-01",
+    "mode": "Reference only",
+    "role": "Security audits; selected file returned 404"
+  },
+  {
+    "repo": "coollabsio/coolify",
+    "branch": "main",
+    "license": "Apache-2.0",
+    "lastPush": "2026-12-01",
+    "mode": "Reference only",
+    "role": "Self-hosted deployment"
+  },
+  {
+    "repo": "dokku/dokku",
+    "branch": "master",
+    "license": "MIT",
+    "lastPush": "2026-12-02",
+    "mode": "Reference only",
+    "role": "Single-host PaaS"
+  },
+  {
+    "repo": "caddyserver/caddy",
+    "branch": "master",
+    "license": "Apache-2.0",
+    "lastPush": "2026-12-02",
+    "mode": "Reference only",
+    "role": "HTTPS reverse proxy"
+  },
+  {
+    "repo": "traefik/traefik",
+    "branch": "master",
+    "license": "MIT",
+    "lastPush": "2026-12-01",
+    "mode": "Reference only",
+    "role": "Dynamic service routing"
+  },
+  {
+    "repo": "fastapi/full-stack-fastapi-template",
+    "branch": "master",
+    "license": "MIT",
+    "lastPush": "2026-12-01",
+    "mode": "Reference only",
+    "role": "Full-stack template"
+  },
+  {
+    "repo": "OWASP/ASVS",
+    "branch": "master",
+    "license": "CC-BY-SA-4.0",
+    "lastPush": "2026-12-02",
+    "mode": "Reference only",
+    "role": "Security verification"
+  },
+  {
+    "repo": "grafana/k6",
+    "branch": "master",
+    "license": "AGPL-3.0",
+    "lastPush": "2026-12-01",
+    "mode": "Reference only",
+    "role": "Separate load test tool"
+  },
+  {
+    "repo": "prometheus/prometheus",
+    "branch": "main",
+    "license": "Apache-2.0",
+    "lastPush": "2026-12-01",
+    "mode": "Reference only",
+    "role": "Metrics"
+  }
+]

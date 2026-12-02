@@ -1,0 +1,6 @@
+{
+  "database": true,
+  "publicApi": true,
+  "backgroundJobs": true,
+  "production": true
+}

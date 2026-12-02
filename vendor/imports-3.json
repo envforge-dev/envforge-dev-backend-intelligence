@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "vstorm-co/production-stack-skills",
+    "path": "LICENSE",
+    "dest": "vendor/production-stack-skills/LICENSE",
+    "sha": "fad95905095230991f6b126716d3235d103b5ff5"
+  },
+  {
+    "repo": "vstorm-co/production-stack-skills",
+    "path": "skills/production-fastapi/SKILL.md",
+    "dest": "vendor/production-stack-skills/production-fastapi/SKILL.md",
+    "sha": "029670e3f2feb3e8b1658edfed8ba9103a5248c9"
+  },
+  {
+    "repo": "vstorm-co/production-stack-skills",
+    "path": "skills/production-docker/SKILL.md",
+    "dest": "vendor/production-stack-skills/production-docker/SKILL.md",
+    "sha": "57e27d2fd298021f7cf4ca29b696cc7a61e19b39"
+  },
+  {
+    "repo": "vstorm-co/production-stack-skills",
+    "path": "skills/production-security/SKILL.md",
+    "dest": "vendor/production-stack-skills/production-security/SKILL.md",
+    "sha": "6cb64072f5f63601ddbd42f4da75021d9a451f90"
+  },
+  {
+    "repo": "laravel/boost",
+    "path": "LICENSE.md",
+    "dest": "vendor/laravel-boost/LICENSE.md",
+    "sha": "79810c848f8bdbd8f1629f46079ad482f33fc371"
+  },
+  {
+    "repo": "laravel/boost",
+    "path": "README.md",
+    "dest": "vendor/laravel-boost/README.md",
+    "sha": "229cd43dd1e55adb20064afbddac9ec0895ba70d"
+  },
+  {
+    "repo": "supabase/agent-skills",
+    "path": "LICENSE",
+    "dest": "vendor/supabase-agent-skills/LICENSE",
+    "sha": "d3c9e94fbc6c28f66ecb5a01407d543c99c811b6"
+  }
+]

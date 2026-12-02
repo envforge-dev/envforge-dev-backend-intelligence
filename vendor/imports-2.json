@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "LICENSE",
+    "dest": "vendor/claude-skills/LICENSE",
+    "sha": "c3e30bcc287d6a1ebdb4ab29c10d344fd1053639"
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/skills/database-schema-designer/SKILL.md",
+    "dest": "vendor/claude-skills/database-schema-designer/SKILL.md",
+    "sha": "66b229c6568b1879a81e51171ff9b5b082d3838e"
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/skills/env-secrets-manager/SKILL.md",
+    "dest": "vendor/claude-skills/env-secrets-manager/SKILL.md",
+    "sha": "75bdef7184b82e74b069132e13abc5656889cee3"
+  },
+  {
+    "repo": "kerwinarlan/backend-engineering-intelligence",
+    "path": "LICENSE",
+    "dest": "vendor/backend-engineering-intelligence/LICENSE",
+    "sha": "9b58f23dbd145fa78e1f2db8bbaafcca27332fd6"
+  },
+  {
+    "repo": "kerwinarlan/backend-engineering-intelligence",
+    "path": "skills/backend-director/SKILL.md",
+    "dest": "vendor/backend-engineering-intelligence/backend-director/SKILL.md",
+    "sha": "e876360988970e99f7925aaa1d1c32f80182cdbd"
+  },
+  {
+    "repo": "kerwinarlan/backend-engineering-intelligence",
+    "path": "skills/production-readiness/SKILL.md",
+    "dest": "vendor/backend-engineering-intelligence/production-readiness/SKILL.md",
+    "sha": "60899da5b1daae903b6fd12cb82dc3fa6da285e1"
+  },
+  {
+    "repo": "kerwinarlan/backend-engineering-intelligence",
+    "path": "skills/reliability-pass/SKILL.md",
+    "dest": "vendor/backend-engineering-intelligence/reliability-pass/SKILL.md",
+    "sha": "0a485df9629a443e07dba69880f0a02a27a7cfeb"
+  }
+]

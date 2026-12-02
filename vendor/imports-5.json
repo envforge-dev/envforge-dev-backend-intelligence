@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "affaan-m/ECC",
+    "path": "skills/deployment-patterns/SKILL.md",
+    "dest": "vendor/ecc/deployment-patterns/SKILL.md",
+    "sha": "b9d279f8a99889b6f36db99b17b762374474dc99"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "path": "skills/docker-patterns/SKILL.md",
+    "dest": "vendor/ecc/docker-patterns/SKILL.md",
+    "sha": "36e792966e771f84ea0f2ebf48dc9577b05a07a9"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "path": "skills/postgres-patterns/SKILL.md",
+    "dest": "vendor/ecc/postgres-patterns/SKILL.md",
+    "sha": "12a3a4a05c2278c7fe1316d9403b5ca037dadf69"
+  },
+  {
+    "repo": "vstorm-co/production-stack-skills",
+    "path": "skills/production-monitoring/SKILL.md",
+    "dest": "vendor/production-stack-skills/production-monitoring/SKILL.md",
+    "sha": "f16f270ef86a97fa0afc57213fb09390840950a2"
+  },
+  {
+    "repo": "vstorm-co/production-stack-skills",
+    "path": "skills/production-deploy/SKILL.md",
+    "dest": "vendor/production-stack-skills/production-deploy/SKILL.md",
+    "sha": "74d9c10d1e02fd67b91ebcda1df8ce4aed19bcdc"
+  }
+]

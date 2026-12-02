@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "supabase/agent-skills",
+    "path": "skills/supabase-postgres-best-practices/SKILL.md",
+    "dest": "vendor/supabase-agent-skills/supabase-postgres-best-practices/SKILL.md",
+    "sha": "6400792389dfcc82c81953054e546bd72ebcd259"
+  },
+  {
+    "repo": "cloudflare/skills",
+    "path": "LICENSE",
+    "dest": "vendor/cloudflare-skills/LICENSE",
+    "sha": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835"
+  },
+  {
+    "repo": "cloudflare/skills",
+    "path": "skills/workers-best-practices/SKILL.md",
+    "dest": "vendor/cloudflare-skills/workers-best-practices/SKILL.md",
+    "sha": "d150906f403b130b68e7e47b958c4e46fbd053f3"
+  }
+]

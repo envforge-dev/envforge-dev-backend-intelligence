@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "wshobson/agents",
+    "path": "LICENSE",
+    "dest": "vendor/wshobson-agents/LICENSE",
+    "sha": "326f0a55c96e672fedf9d807ca043c00df05ba0e"
+  },
+  {
+    "repo": "wshobson/agents",
+    "path": "plugins/backend-development/skills/api-design-principles/SKILL.md",
+    "dest": "vendor/wshobson-agents/api-design-principles/SKILL.md",
+    "sha": "e914fb423af914a6213a72ea537df179a7768233"
+  },
+  {
+    "repo": "wshobson/agents",
+    "path": "plugins/backend-development/skills/architecture-patterns/SKILL.md",
+    "dest": "vendor/wshobson-agents/architecture-patterns/SKILL.md",
+    "sha": "d893cabeab6a84c17bd0dd4ea9f56b3c4d02c0f5"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "path": "LICENSE",
+    "dest": "vendor/ecc/LICENSE",
+    "sha": "b832b6f642312312367c07688dc7426db40a82ed"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "path": "skills/backend-patterns/SKILL.md",
+    "dest": "vendor/ecc/backend-patterns/SKILL.md",
+    "sha": "1142d0a51de34808f8493bac40b68aa745dcd80e"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "path": "skills/database-migrations/SKILL.md",
+    "dest": "vendor/ecc/database-migrations/SKILL.md",
+    "sha": "1558783dcc660799aef54199aebf34f781de612d"
+  },
+  {
+    "repo": "affaan-m/ECC",
+    "path": "skills/security-review/SKILL.md",
+    "dest": "vendor/ecc/security-review/SKILL.md",
+    "sha": "5331996fcfd853e883962f76771a665549c2cdf3"
+  }
+]

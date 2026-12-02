@@ -1,0 +1,18 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {plan,assess,auditDocker} from "../src/engine.mjs";
+const P={"database":true,"publicApi":true,"backgroundJobs":true,"production":true};
+const E=id=>({id,status:"pass",exitCode:0,command:"synthetic-test",artifact:"synthetic.log",revision:"fixture",environment:"fixture"});
+const throws=fn=>{try{fn();return false}catch{return true}};
+test("all gates",()=>assert.ok((()=>plan(P).length===20)()));
+test("missing gate blocked",()=>assert.ok((()=>assess(P,[]).status==="BLOCKED")()));
+test("complete metadata",()=>assert.ok((()=>assess(P,plan(P).map(E)).status==="EVIDENCE_DECLARED_COMPLETE")()));
+test("nonzero pass rejected",()=>assert.ok((()=>throws(()=>assess(P,[{...E("build"),exitCode:1}])))()));
+test("missing artifact rejected",()=>assert.ok((()=>throws(()=>assess(P,[{...E("build"),artifact:""}])))()));
+test("duplicate rejected",()=>assert.ok((()=>throws(()=>assess(P,[E("build"),E("build")])))()));
+test("unknown rejected",()=>assert.ok((()=>throws(()=>assess(P,[E("fake")])))()));
+test("failure blocked",()=>assert.ok((()=>assess(P,[{...E("build"),status:"fail",exitCode:1}]).status==="BLOCKED")()));
+test("explicit profile",()=>assert.ok((()=>throws(()=>plan({})))()));
+test("unsafe Dockerfile",()=>assert.ok((()=>auditDocker("FROM node:latest\nENV API_KEY=example\nRUN curl https://example.org/a | sh\nUSER root").issues.length===4)()));
+test("nonroot versioned Dockerfile",()=>assert.ok((()=>auditDocker("FROM node:22\nUSER 1000").issues.length===0)()));
+test("multistage final user",()=>assert.ok((()=>auditDocker("FROM node:22 AS build\nUSER 1000\nFROM node:22\nRUN echo ok").issues.some(x=>x.code==="FINAL_USER_REVIEW"))()));
