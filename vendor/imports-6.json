@@ -1,0 +1,100 @@
+[
+  {
+    "repo": "obra/superpowers",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/superpowers/LICENSE",
+    "sha": "abf0390320aa14406af7a520b9b0739fdda9bf08"
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "main",
+    "path": "skills/systematic-debugging/SKILL.md",
+    "dest": "vendor/superpowers/skills/systematic-debugging/SKILL.md",
+    "sha": "62fc752aaef59a8bbed5d305f4cadc60f8ae07ed"
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "main",
+    "path": "skills/test-driven-development/SKILL.md",
+    "dest": "vendor/superpowers/skills/test-driven-development/SKILL.md",
+    "sha": "46838cc9e893c06259e3bdad0fc2425b36242f15"
+  },
+  {
+    "repo": "obra/superpowers",
+    "ref": "main",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "dest": "vendor/superpowers/skills/verification-before-completion/SKILL.md",
+    "sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/addy-agent-skills/LICENSE",
+    "sha": "d67778ada6b9cda6227e9130da182c13e73c8b2e"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "ref": "main",
+    "path": "skills/api-and-interface-design/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/api-and-interface-design/SKILL.md",
+    "sha": "ce58d72ed0ee6568400f36564c94becfaeede717"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "ref": "main",
+    "path": "skills/security-and-hardening/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/security-and-hardening/SKILL.md",
+    "sha": "03e427de05f2780d7b4618542be9ed1c03ea84a9"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "ref": "main",
+    "path": "skills/observability-and-instrumentation/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/observability-and-instrumentation/SKILL.md",
+    "sha": "7cfd593d226bf66bdd557a2f248e6f95780d618e"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "ref": "main",
+    "path": "skills/performance-optimization/SKILL.md",
+    "dest": "vendor/addy-agent-skills/skills/performance-optimization/SKILL.md",
+    "sha": "3059f41a1ebd30e09bb67c0a6ab38bf09ad2e32d"
+  },
+  {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/voltagent/LICENSE",
+    "sha": "d0d77b4b2054f2e2ac448150dc1ac6acc4112281"
+  },
+  {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "ref": "main",
+    "path": "categories/03-infrastructure/sre-engineer.md",
+    "dest": "vendor/voltagent/categories/03-infrastructure/sre-engineer.md",
+    "sha": "5439eab6062a8c48256185355caf320240c22f32"
+  },
+  {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "ref": "main",
+    "path": "categories/03-infrastructure/database-administrator.md",
+    "dest": "vendor/voltagent/categories/03-infrastructure/database-administrator.md",
+    "sha": "37fc0dc7c9ca6bc267f9d275aeb02eb449bc5dbc"
+  },
+  {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "ref": "main",
+    "path": "categories/03-infrastructure/devops-incident-responder.md",
+    "dest": "vendor/voltagent/categories/03-infrastructure/devops-incident-responder.md",
+    "sha": "a01cbd67a20776545f9200a2fa87e3d2a42c1c3f"
+  },
+  {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "ref": "main",
+    "path": "categories/04-quality-security/security-auditor.md",
+    "dest": "vendor/voltagent/categories/04-quality-security/security-auditor.md",
+    "sha": "6e83d981c8a525358908c1e86cc23fe7d7477a02"
+  }
+]

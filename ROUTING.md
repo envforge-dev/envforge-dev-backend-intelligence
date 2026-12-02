@@ -14,3 +14,14 @@ Apply the unified SKILL.md workflow; do not activate every upstream instruction 
 | Additional review | Mayanklau backend-skill and Borghei senior-backend (reference only) |
 
 Do not install competing frameworks or proxies indiscriminately. Read sources when relevant, review embedded commands independently, and never execute them automatically. Verify official current docs before using APIs or deployment settings. No production data or credentials in test fixtures.
+
+## Expanded references
+- Debugging and verification: vendor/superpowers/skills/systematic-debugging/SKILL.md, test-driven-development/SKILL.md and verification-before-completion/SKILL.md (same skills directory).
+- API and reliability: vendor/addy-agent-skills/skills/api-and-interface-design/SKILL.md, security-and-hardening/SKILL.md, observability-and-instrumentation/SKILL.md, performance-optimization/SKILL.md (same directory).
+- Specialists: vendor/voltagent/categories/03-infrastructure/sre-engineer.md, database-administrator.md, devops-incident-responder.md; categories/04-quality-security/security-auditor.md.
+- Redis: vendor/redis/skills/redis-connections/SKILL.md, redis-security/SKILL.md and redis-clustering/SKILL.md.
+- Prisma: vendor/prisma/prisma-orm-setup/SKILL.md and prisma-client-api/SKILL.md.
+- Neon: vendor/neon/skills/neon-postgres/SKILL.md.
+- Firebase: vendor/firebase/skills/firebase-auth-basics/SKILL.md and firebase-security-rules-auditor/SKILL.md.
+- Sentry: vendor/sentry/skills/security-review/SKILL.md, gha-security-review/SKILL.md and django-perf-review/SKILL.md.
+- Further external references: HashiCorp agent-skills, Microsoft Azure skills, Vercel agent-skills, Agentic Awesome Skills, Claude Code Toolkit. No files imported from these five in this release.

@@ -1,0 +1,114 @@
+[
+  {
+    "repo": "redis/agent-skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/redis/LICENSE",
+    "sha": "f657577d5fdfa136f56e9e76538308601ae0cd54"
+  },
+  {
+    "repo": "redis/agent-skills",
+    "ref": "main",
+    "path": "skills/redis-connections/SKILL.md",
+    "dest": "vendor/redis/skills/redis-connections/SKILL.md",
+    "sha": "53f367a9a4ed6a4bf9c3c29a441dcfa1ee91a114"
+  },
+  {
+    "repo": "redis/agent-skills",
+    "ref": "main",
+    "path": "skills/redis-security/SKILL.md",
+    "dest": "vendor/redis/skills/redis-security/SKILL.md",
+    "sha": "661ba11f06c9a31203dfe6b828bd2c714d0a258e"
+  },
+  {
+    "repo": "redis/agent-skills",
+    "ref": "main",
+    "path": "skills/redis-clustering/SKILL.md",
+    "dest": "vendor/redis/skills/redis-clustering/SKILL.md",
+    "sha": "fff4d7c7008560b7fa329a5e9e606efbc5b1bf3f"
+  },
+  {
+    "repo": "prisma/skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/prisma/LICENSE",
+    "sha": "cff9f2c6d509cccd360cc36634e193b7355dc322"
+  },
+  {
+    "repo": "prisma/skills",
+    "ref": "main",
+    "path": "prisma-orm-setup/SKILL.md",
+    "dest": "vendor/prisma/prisma-orm-setup/SKILL.md",
+    "sha": "141f011c4fcb3dbe3082bab6149987826baeb8a5"
+  },
+  {
+    "repo": "prisma/skills",
+    "ref": "main",
+    "path": "prisma-client-api/SKILL.md",
+    "dest": "vendor/prisma/prisma-client-api/SKILL.md",
+    "sha": "57aa8a52e9d81fc63d3f7e0f085ebeb71f39ef7d"
+  },
+  {
+    "repo": "neondatabase/agent-skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/neon/LICENSE",
+    "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  {
+    "repo": "neondatabase/agent-skills",
+    "ref": "main",
+    "path": "skills/neon-postgres/SKILL.md",
+    "dest": "vendor/neon/skills/neon-postgres/SKILL.md",
+    "sha": "b5ecf86ad28819140351a3cc4db0d1e89e37c9e9"
+  },
+  {
+    "repo": "firebase/agent-skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/firebase/LICENSE",
+    "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  {
+    "repo": "firebase/agent-skills",
+    "ref": "main",
+    "path": "skills/firebase-auth-basics/SKILL.md",
+    "dest": "vendor/firebase/skills/firebase-auth-basics/SKILL.md",
+    "sha": "d66d9f8c53d34c86042581c8bb1a5a3c5a67c780"
+  },
+  {
+    "repo": "firebase/agent-skills",
+    "ref": "main",
+    "path": "skills/firebase-security-rules-auditor/SKILL.md",
+    "dest": "vendor/firebase/skills/firebase-security-rules-auditor/SKILL.md",
+    "sha": "18d1abac06cd7f2a6546fc05d6590e43e770a1ad"
+  },
+  {
+    "repo": "getsentry/skills",
+    "ref": "main",
+    "path": "LICENSE",
+    "dest": "vendor/sentry/LICENSE",
+    "sha": "753a6c03c60a9232405d05170bd3ad3cab49a1ef"
+  },
+  {
+    "repo": "getsentry/skills",
+    "ref": "main",
+    "path": "skills/gha-security-review/SKILL.md",
+    "dest": "vendor/sentry/skills/gha-security-review/SKILL.md",
+    "sha": "7ef6c6ed67a57539e62e6465acf5a8a45fab12d0"
+  },
+  {
+    "repo": "getsentry/skills",
+    "ref": "main",
+    "path": "skills/security-review/SKILL.md",
+    "dest": "vendor/sentry/skills/security-review/SKILL.md",
+    "sha": "63d362f046e78729cd3ac563d20238b2da2e7392"
+  },
+  {
+    "repo": "getsentry/skills",
+    "ref": "main",
+    "path": "skills/django-perf-review/SKILL.md",
+    "dest": "vendor/sentry/skills/django-perf-review/SKILL.md",
+    "sha": "ffc264e0b02ce0110d55cfbece839b1f525da310"
+  }
+]

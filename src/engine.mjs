@@ -16,3 +16,25 @@ function auditDocker(text){
  if(!fromCount)issues.push({code:"MISSING_FROM",line:0});if(!lastUser||/^(?:root|0)(?::|$)/i.test(lastUser))issues.push({code:"FINAL_USER_REVIEW",line:0});return {issues,scope:"Conservative Dockerfile heuristics, not a parser or security certification."};
 }
 export {plan,assess,auditDocker};
+
+function verifyArtifacts(profile,records,expected,checkArtifact){
+ const base=assess(profile,records);
+ if(!expected||typeof expected.revision!=="string"||!expected.revision.trim()||typeof expected.environment!=="string"||!expected.environment.trim())throw Error("Expected revision and environment required");
+ if(typeof checkArtifact!=="function")throw Error("Artifact verifier required");
+ const results=base.required.map(g=>{
+  const r=records.find(x=>x.id===g.id);
+  if(!r||r.status!=="pass")return {...g,artifactStatus:"NOT_VERIFIED"};
+  const failures=[];
+  if(r.revision!==expected.revision)failures.push("REVISION_MISMATCH");
+  if(r.environment!==expected.environment)failures.push("ENVIRONMENT_MISMATCH");
+  if(typeof r.sha256!=="string"||!/^[a-f0-9]{64}$/i.test(r.sha256))failures.push("INVALID_DIGEST");
+  if(!failures.length){
+   let match=false;
+   try{match=checkArtifact(r.artifact,r.sha256.toLowerCase())===true;}catch{}
+   if(!match)failures.push("ARTIFACT_UNAVAILABLE_OR_CHANGED");
+  }
+  return {...g,artifactStatus:failures.length?"FAILED":"MATCHED",failures};
+ });
+ return {status:results.every(r=>r.status==="pass"&&r.artifactStatus==="MATCHED")?"ARTIFACTS_MATCH_DECLARATIONS":"BLOCKED",required:results,scope:"Local artifact hashes and declared revision/environment matched. Does not prove test execution, coverage, authenticity, security or release readiness."};
+}
+export {verifyArtifacts};

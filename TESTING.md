@@ -14,3 +14,6 @@ Twelve direct assertions on authored JS functions passed in a JS runtime on Dece
 - PASS: unsafe Dockerfile
 - PASS: nonroot versioned Dockerfile
 - PASS: multistage final user
+
+## v0.2 validation
+Seven direct policy smoke assertions passed using a simplified assessment fixture in the JS tool runtime. Node tests exercise the actual integrated functions and local report hashes, changed files, missing files and path traversal/symlink escape. Full CI not confirmed at commit time. No real backend or upstream runtime benchmark performed.

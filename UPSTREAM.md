@@ -25,3 +25,23 @@ All 19 prior candidates checked through GitHub metadata. Last-push dates are not
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | main | Apache-2.0 | 2026-12-01 | Reference only | Metrics |
 
 Mayanklau has no identified redistribution license. Borghei explicitly uses Commons Clause. Trail of Bits and OWASP ASVS remain separate share-alike references; k6 remains an independently installed AGPL tool. No source code from those projects copied.
+
+## Expansion v0.2 — 2026-12-02
+
+13 additional repositories checked, eight represented by selected documents, five reference only. Total 32 distinct repositories inventoried; 16 represented by selected imports. GitHub stars are a metadata snapshot, not a quality test. No full upstream execution, comprehensive license audit or comparison completed.
+
+| Repository | License | Stars | Mode | Role |
+|---|---|---:|---|---|
+| [obra/superpowers](https://github.com/obra/superpowers) | MIT | 330816 | Imported | Debugging, TDD, verification |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | 121926 | Imported | API design, security, performance and telemetry |
+| [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | 26884 | Imported | SRE, DBA, incident response and security |
+| [redis/agent-skills](https://github.com/redis/agent-skills) | MIT | 177 | Imported | Redis connections, security and clustering |
+| [prisma/skills](https://github.com/prisma/skills) | MIT | 80 | Imported | Prisma ORM and client API |
+| [neondatabase/agent-skills](https://github.com/neondatabase/agent-skills) | Apache-2.0 | 121 | Imported | Serverless Postgres |
+| [firebase/agent-skills](https://github.com/firebase/agent-skills) | Apache-2.0 | 533 | Imported | Auth and security rules |
+| [getsentry/skills](https://github.com/getsentry/skills) | Apache-2.0 | 1220 | Imported | CI security and Django performance |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | MIT metadata | 50704 | Reference only | Large aggregate, avoid duplicate material |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Unclear root license | 35325 | Reference only | Deployment |
+| [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) | Apache-2.0 metadata | 2883 | Reference only | Engineering toolkit |
+| [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) | MPL-2.0 metadata | 948 | Reference only | Terraform |
+| [microsoft/azure-skills](https://github.com/microsoft/azure-skills) | MIT metadata | 1687 | Reference only | Azure |

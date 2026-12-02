@@ -150,5 +150,122 @@
     "lastPush": "2026-12-01",
     "mode": "Reference only",
     "role": "Metrics"
+  },
+  {
+    "repo": "obra/superpowers",
+    "branch": "main",
+    "license": "MIT",
+    "stars": 330816,
+    "mode": "Imported",
+    "role": "Debugging, TDD, verification",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "branch": "main",
+    "license": "MIT",
+    "stars": 121926,
+    "mode": "Imported",
+    "role": "API design, security, performance and telemetry",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "branch": "main",
+    "license": "MIT",
+    "stars": 26884,
+    "mode": "Imported",
+    "role": "SRE, DBA, incident response and security",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "redis/agent-skills",
+    "branch": "main",
+    "license": "MIT",
+    "stars": 177,
+    "mode": "Imported",
+    "role": "Redis connections, security and clustering",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "prisma/skills",
+    "branch": "main",
+    "license": "MIT",
+    "stars": 80,
+    "mode": "Imported",
+    "role": "Prisma ORM and client API",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "neondatabase/agent-skills",
+    "branch": "main",
+    "license": "Apache-2.0",
+    "stars": 121,
+    "mode": "Imported",
+    "role": "Serverless Postgres",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "firebase/agent-skills",
+    "branch": "main",
+    "license": "Apache-2.0",
+    "stars": 533,
+    "mode": "Imported",
+    "role": "Auth and security rules",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "getsentry/skills",
+    "branch": "main",
+    "license": "Apache-2.0",
+    "stars": 1220,
+    "mode": "Imported",
+    "role": "CI security and Django performance",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "branch": "main",
+    "license": "MIT metadata",
+    "stars": 50704,
+    "mode": "Reference only",
+    "role": "Large aggregate, avoid duplicate material",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "vercel-labs/agent-skills",
+    "branch": "main",
+    "license": "Unclear root license",
+    "stars": 35325,
+    "mode": "Reference only",
+    "role": "Deployment",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "rohitg00/awesome-claude-code-toolkit",
+    "branch": "main",
+    "license": "Apache-2.0 metadata",
+    "stars": 2883,
+    "mode": "Reference only",
+    "role": "Engineering toolkit",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "hashicorp/agent-skills",
+    "branch": "main",
+    "license": "MPL-2.0 metadata",
+    "stars": 948,
+    "mode": "Reference only",
+    "role": "Terraform",
+    "observed": "2026-12-02"
+  },
+  {
+    "repo": "microsoft/azure-skills",
+    "branch": "main",
+    "license": "MIT metadata",
+    "stars": 1687,
+    "mode": "Reference only",
+    "role": "Azure",
+    "observed": "2026-12-02"
   }
 ]
